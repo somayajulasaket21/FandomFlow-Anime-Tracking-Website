@@ -1,0 +1,574 @@
+[
+  {
+    "id": 1,
+    "title": "Attack on Titan",
+    "type": "Anime",
+    "genre": "Action, Drama, Fantasy",
+    "rating": 9.0,
+    "seasons": 4,
+    "episodes": 87,
+    "description": "Humanity hides behind massive walls to survive against monstrous Titans, unaware of the dark truths that lie beyond them. Eren Yeager dreams of a world without cages and swears vengeance after a tragic attack changes his life forever. As wars erupt and loyalties begin to crumble, the true history of mankind slowly surfaces. A powerful story about freedom, sacrifice, and the devastating cost of hatred.",
+    "image": "https://image.tmdb.org/t/p/w500/hTP1DtLGFamjfu8WqjnuQdP1n4i.jpg",
+    "platforms": [
+      "Netflix",
+      "Crunchyroll"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Demon Slayer",
+    "type": "Anime",
+    "genre": "Action, Supernatural",
+    "rating": 8.8,
+    "seasons": 4,
+    "episodes": 55,
+    "description": "After his family is brutally murdered by demons, Tanjiro Kamado becomes determined to protect his only surviving sister Nezuko, who has been transformed into a demon herself. He joins the Demon Slayer Corps and faces deadly enemies while uncovering ancient secrets. Through every battle and loss, he struggles to balance compassion and vengeance. A visually stunning journey of heart, hope, and unbreakable resolve.",
+    "image": "https://image.tmdb.org/t/p/original/bV0ZCL0IqrTQKClu6EtXlZaJevD.jpg",
+    "platforms": [
+      "Netflix",
+      "Crunchyroll"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Jujutsu Kaisen",
+    "type": "Anime",
+    "genre": "Action, Dark Fantasy",
+    "rating": 8.7,
+    "seasons": 2,
+    "episodes": 47,
+    "description": "Yuji Itadori becomes the unwitting host of Sukuna, the King of Curses, after swallowing a forbidden relic to save his friends. He enters the hidden world of jujutsu sorcerers, where curses born from human fear threaten society from the shadows. As battles intensify and tragedies unfold, he is forced to confront fate, morality, and loss. A brutal and emotional story of power, consequence, and humanity.",
+    "image": "https://image.tmdb.org/t/p/w500/g1rK2nRXSidcMwNliWDIroWWGTn.jpg",
+    "platforms": [
+      "Netflix",
+      "Crunchyroll"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Death Note",
+    "type": "Anime",
+    "genre": "Psychological, Thriller",
+    "rating": 8.9,
+    "seasons": 1,
+    "episodes": 37,
+    "description": "When Light Yagami discovers a mysterious notebook that can kill anyone whose name is written in it, he decides to reshape the world according to his own ideals of justice. As he becomes the feared figure known as Kira, a legendary detective named L begins a tense intellectual battle against him. The world watches as morality, obsession, and ambition blur into chaos. A chilling masterpiece of strategy and psychological warfare.",
+    "image": "https://image.tmdb.org/t/p/w500/iigTJJskR1PcjjXqxdyJwVB3BoU.jpg",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "One Punch Man",
+    "type": "Anime",
+    "genre": "Action, Comedy",
+    "rating": 8.5,
+    "seasons": 2,
+    "episodes": 24,
+    "description": "Saitama trains to the point of surpassing human limits and gains overwhelming strength, able to defeat any opponent with a single punch. Instead of thrill or glory, he finds only boredom and a longing for a worthy challenge. As heroes and monsters clash across the cities, his existence questions what true purpose and satisfaction really mean. A clever and hilarious satire of superhero and shonen tropes.",
+    "image": "https://image.tmdb.org/t/p/w500/iE3s0lG5QVdEHOEZnoAxjmMtvne.jpg",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Naruto Shippuden",
+    "type": "Anime",
+    "genre": "Action, Adventure",
+    "rating": 8.6,
+    "seasons": 21,
+    "episodes": 500,
+    "description": "Years after training abroad, Naruto Uzumaki returns to the Hidden Leaf Village stronger and more determined than ever. As powerful enemies emerge and a massive world-shaping war approaches, he must confront his past, his loneliness, and his responsibility as a shinobi. Friendships are tested, bonds are broken, and destinies collide. A timeless journey of growth, pain, loyalty, and hope.",
+    "image": "https://m.media-amazon.com/images/I/81Zj-BWityL.jpg",
+    "platforms": [
+      "Netflix",
+      "Crunchyroll"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "My Hero Academia",
+    "type": "Anime",
+    "genre": "Action, Superhero",
+    "rating": 8.3,
+    "seasons": 6,
+    "episodes": 138,
+    "description": "In a world where nearly everyone is born with unique powers called Quirks, Izuku Midoriya dreams of becoming a hero despite being born powerless. When he inherits the legendary ability of the Symbol of Peace, his life changes forever. Training at U.A. High forces him to confront danger, sacrifice, and responsibility. A heartfelt story about courage, legacy, and the meaning of heroism.",
+    "image": "https://image.tmdb.org/t/p/w500/ivOLM47yJt90P19RH1NvJrAJz9F.jpg",
+    "platforms": [
+      "Netflix",
+      "Crunchyroll"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Chainsaw Man",
+    "type": "Anime",
+    "genre": "Action, Horror",
+    "rating": 8.6,
+    "seasons": 1,
+    "episodes": 12,
+    "description": "Denji lives a harsh and lonely life until he fuses with his chainsaw demon companion Pochita and becomes a hybrid weapon. He joins Public Safety as a devil hunter, chasing dreams of comfort and belonging while facing terrifying enemies. The line between humanity and monstrosity blurs as violence and loss consume his world. A raw and emotional story about survival, desire, and identity.",
+    "image": "https://image.tmdb.org/t/p/w500/npdB6eFzizki0WaZ1OvKcJrWe97.jpg",
+    "platforms": [
+      "Crunchyroll"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Tokyo Ghoul",
+    "type": "Anime",
+    "genre": "Horror, Dark Fantasy",
+    "rating": 8.0,
+    "seasons": 4,
+    "episodes": 48,
+    "description": "After a fatal encounter, Kaneki becomes a half-ghoul and is forced into a hidden society that feeds on humans to survive. Struggling between two worlds, he begins to lose his sense of identity and morality. The fragile balance of the city shatters as power shifts and secrets are revealed. A tragic and haunting exploration of fear, isolation, and transformation.",
+    "image": "https://m.media-amazon.com/images/I/71GRAFNABhL._AC_UF894,1000_QL80_.jpg",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Blue Lock",
+    "type": "Anime",
+    "genre": "Sports, Drama",
+    "rating": 8.4,
+    "seasons": 1,
+    "episodes": 24,
+    "description": "Japan creates a radical training program designed to forge the most selfish and unstoppable striker in football history. Yoichi Isagi joins Blue Lock, where ego, rivalry, and ambition collide in intense psychological battles. Friendships break, alliances shift, and dreams turn ruthless. A thrilling story about obsession, competition, and the will to stand above all others.",
+    "image": "https://images-cdn.ubuy.co.in/693cf8f4e12f896aae051ba8-maxi-posters-blue-lock-characters.jpg",
+    "platforms": [
+      "Netflix",
+      "Crunchyroll"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Your Name",
+    "type": "Anime Movie",
+    "genre": "Romance, Fantasy",
+    "rating": 9.1,
+    "seasons": 1,
+    "episodes": 1,
+    "description": "Two strangers mysteriously begin switching bodies across time and distance, discovering each other's lives while forming a deep emotional bond. As they search for the truth behind their connection, a forgotten tragedy slowly resurfaces. Their fate becomes a race against time and memory. A breathtaking story about love, destiny, and the fleeting moments that shape our lives.",
+    "image": "https://image.tmdb.org/t/p/w500/q719jXXEzOoYaps6babgKnONONX.jpg",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Spirited Away",
+    "type": "Anime Movie",
+    "genre": "Fantasy, Adventure",
+    "rating": 9.2,
+    "seasons": 1,
+    "episodes": 1,
+    "description": "A young girl becomes trapped in a mysterious spirit world after her parents stumble upon an abandoned bathhouse. Forced to work among strange beings and forgotten gods, she must uncover courage she never knew she had. Along the way, she learns about greed, love, and kindness in a world beyond reason. A timeless masterpiece of imagination and wonder.",
+    "image": "https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "A Silent Voice",
+    "type": "Anime Movie",
+    "genre": "Drama, Romance",
+    "rating": 8.9,
+    "seasons": 1,
+    "episodes": 1,
+    "description": "After bullying a deaf classmate during childhood, Shoya Ishida grows up filled with regret and isolation. Seeking redemption, he reunites with the girl he once hurt and begins a difficult journey toward forgiveness. Through pain and healing, both confront their past and rediscover self-worth. A deeply emotional story about empathy, regret, and the power of connection.",
+    "image": "https://image.tmdb.org/t/p/w500/tuFaWiqX0TXoWu7DGNcmX3UW7sT.jpg",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "The Garden of Words",
+    "type": "Anime Movie",
+    "genre": "Romance, Drama",
+    "rating": 8.1,
+    "seasons": 1,
+    "episodes": 1,
+    "description": "A lonely student and an enigmatic woman form an unlikely bond after repeatedly meeting in a quiet garden on rainy mornings. As their relationship grows, unspoken emotions begin to surface between them. Yet both are bound by circumstances they cannot easily escape. A poetic and atmospheric tale about longing, solitude, and fleeting human connections.",
+    "image": "https://i.pinimg.com/474x/97/1c/39/971c3945467f62a4e2705fb73a5a8a3d.jpg",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Weathering With You",
+    "type": "Anime Movie",
+    "genre": "Romance, Fantasy",
+    "rating": 8.3,
+    "seasons": 1,
+    "episodes": 1,
+    "description": "A runaway boy arrives in Tokyo and meets a mysterious girl with the power to control the weather. As they bring hope to the city through sunlight, they unknowingly disrupt the natural balance of the world. Love and sacrifice collide as fate forces them to make an impossible choice. A beautiful story about youth, climate, and the cost of happiness.",
+    "image": "https://image.tmdb.org/t/p/w500/qgrk7r1fV4IjuoeiGS5HOhXNdLJ.jpg",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Violet Evergarden: The Movie",
+    "type": "Anime Movie",
+    "genre": "Drama, Romance",
+    "rating": 9.0,
+    "seasons": 1,
+    "episodes": 1,
+    "description": "Violet continues her journey as a ghostwriter, carrying the weight of war and the memories of the Major who changed her life. As she searches for closure, she encounters people whose lives are deeply touched by her letters. Each meeting brings her closer to understanding her own heart. A moving and beautifully emotional conclusion to her story.",
+    "image": "https://m.media-amazon.com/images/M/MV5BOWUyNDFjOWUtNGM5MS00YTUzLWFhYzYtZDg5NDNjMWJiY2MyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Dragon Ball Super: Broly",
+    "type": "Anime Movie",
+    "genre": "Action, Fantasy",
+    "rating": 8.1,
+    "seasons": 1,
+    "episodes": 1,
+    "description": "Goku and Vegeta encounter a powerful new Saiyan named Broly, whose tragic past fuels unimaginable rage. As old secrets from Planet Vegeta are revealed, a legendary battle unfolds across frozen wastelands and distant worlds. The clash pushes every warrior to their limits. A visually explosive and emotional reimagining of a classic Dragon Ball tale.",
+    "image": "https://image.tmdb.org/t/p/w500/f03YksE4NggUjG75toz4H1YAGRf.jpg",
+    "platforms": [
+      "Crunchyroll"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Sword Art Online",
+    "type": "Anime",
+    "genre": "Sci-Fi, Adventure",
+    "rating": 7.9,
+    "seasons": 4,
+    "episodes": 96,
+    "description": "Thousands of players become trapped inside a virtual reality game where death in the world means death in real life. Kirito must fight to survive while forming fragile bonds in a world built from code and danger. As mysteries unravel, the meaning of reality and connection is challenged. A dramatic journey through love, identity, and digital existence.",
+    "image": "https://media.printler.com/media/photo/126307.jpg?rmode=crop&width=638&height=900",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Haikyuu!!",
+    "type": "Anime",
+    "genre": "Sports, Drama",
+    "rating": 8.9,
+    "seasons": 4,
+    "episodes": 85,
+    "description": "Inspired by a legendary volleyball ace, Hinata dreams of competing at the highest level despite his small stature. After joining Karasuno High, he forms a fierce rivalry and partnership with the genius setter Kageyama. Together they face powerful teams, crushing defeats, and thrilling triumphs. A passionate story about teamwork, determination, and finding strength through others.",
+    "image": "https://m.media-amazon.com/images/I/71DRngOUBAS._AC_UF894,1000_QL80_.jpg",
+    "platforms": [
+      "Netflix",
+      "Crunchyroll"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Mob Psycho 100",
+    "type": "Anime",
+    "genre": "Action, Supernatural",
+    "rating": 8.8,
+    "seasons": 3,
+    "episodes": 37,
+    "description": "Shigeo Kageyama, known as Mob, is a shy boy with overwhelming psychic powers that constantly threaten to spiral out of control. While working under a self-proclaimed psychic mentor, he struggles to understand emotions, identity, and purpose. Every encounter pushes him closer to confronting the truth within himself. A heartfelt and powerful story about growth, empathy, and self-acceptance.",
+    "image": "https://m.media-amazon.com/images/I/713c3XA-RrL._AC_UF1000,1000_QL80_.jpg",
+    "platforms": [
+      "Netflix",
+      "Crunchyroll"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Vinland Saga",
+    "type": "Anime",
+    "genre": "Action, Adventure, Historical",
+    "rating": 9.1,
+    "seasons": 2,
+    "episodes": 48,
+    "description": "Raised on stories of warriors and glory, Thorfinn devotes his life to avenging his father’s death. His journey leads him into a harsh world of war, slavery, and broken ideals, where revenge slowly loses its meaning. As he faces the consequences of violence, he searches for a new path and a reason to live. A deeply emotional Viking epic about grief, redemption, and the struggle to escape hatred.",
+    "image": "https://posterwa.com/cdn/shop/files/VINLANDSAGA4_313c011d-5b47-4bc2-8fe6-69ff16dff9e2.jpg?v=1714563025",
+    "platforms": [
+      "Netflix",
+      "Prime Video"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Bleach: Thousand-Year Blood War",
+    "type": "Anime",
+    "genre": "Action, Supernatural, Fantasy",
+    "rating": 8.9,
+    "seasons": 2,
+    "episodes": 26,
+    "description": "A devastating new enemy known as the Quincy Empire unleashes war against the Soul Society, threatening to erase everything Ichigo Kurosaki has ever fought for. As ancient secrets resurface and hidden truths are uncovered, warriors confront their limits and destinies. Bonds are tested through sacrifice, loss, and determination. A visually stunning continuation of one of anime’s most iconic sagas.",
+    "image": "https://m.media-amazon.com/images/M/MV5BMDYyZDEzNzktNDVhNS00MjJiLWJlZjgtY2IzZDY0OTNjMDU3XkEyXkFqcGc@._V1_.jpg",
+    "platforms": [
+      "Disney+",
+      "Hulu"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Fullmetal Alchemist: Brotherhood",
+    "type": "Anime",
+    "genre": "Action, Adventure, Fantasy",
+    "rating": 9.2,
+    "seasons": 1,
+    "episodes": 64,
+    "description": "After a forbidden act of alchemy goes horribly wrong, brothers Edward and Alphonse Elric embark on a journey to restore their bodies. Their quest leads them through political conspiracies, moral dilemmas, and the dark truth of alchemy itself. Every choice demands sacrifice, every discovery challenges their beliefs. A masterpiece about family, humanity, and the price of ambition.",
+    "image": "https://i.redd.it/05vfe5menv851.jpg",
+    "platforms": [
+      "Netflix",
+      "Crunchyroll"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Hunter x Hunter",
+    "type": "Anime",
+    "genre": "Adventure, Fantasy",
+    "rating": 9.0,
+    "seasons": 6,
+    "episodes": 148,
+    "description": "Gon Freecss leaves his island home to become a Hunter and find his missing father, discovering a world of extraordinary talents and dangers. Along his journey, he forms powerful friendships and confronts enemies who challenge his morality and determination. Every arc grows darker and more complex as the stakes rise. A brilliantly crafted story of growth, loyalty, and discovery.",
+    "image": "https://www.bluedogposters.com.au/cdn/shop/files/hunter_1400x.jpg?v=1717630895",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Code Geass",
+    "type": "Anime",
+    "genre": "Mecha, Drama, Thriller",
+    "rating": 8.9,
+    "seasons": 2,
+    "episodes": 50,
+    "description": "Lelouch vi Britannia gains the mysterious power of Geass, allowing him to command anyone to obey his orders. With hatred toward the empire that destroyed his family, he leads a masked rebellion and rewrites history from the shadows. Every victory comes with tragedy and sacrifice. A gripping tale of politics, strategy, and the cost of absolute power.",
+    "image": "https://i.pinimg.com/736x/46/25/7b/46257b09295131c08488521bda720ab0.jpg",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Steins;Gate",
+    "type": "Anime",
+    "genre": "Sci-Fi, Thriller",
+    "rating": 9.1,
+    "seasons": 1,
+    "episodes": 24,
+    "description": "A self-proclaimed mad scientist accidentally discovers time travel and unknowingly alters reality with every experiment. As timelines twist and tragedies repeat, he must confront heartbreaking consequences to save the people he loves. Every decision reshapes destiny in unpredictable ways. A mind-bending story about science, fate, and sacrifice.",
+    "image": "https://m.media-amazon.com/images/M/MV5BZjI1YjZiMDUtZTI3MC00YTA5LWIzMmMtZmQ0NTZiYWM4NTYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Ranking of Kings",
+    "type": "Anime",
+    "genre": "Fantasy, Adventure, Drama",
+    "rating": 8.7,
+    "seasons": 2,
+    "episodes": 46,
+    "description": "Boji, a small and fragile prince who cannot hear or speak, dreams of becoming the greatest king in the world. Mocked and underestimated by everyone, he sets out on a journey that challenges courage, kindness, and strength in unexpected ways. As friendships grow and dark truths surface, his heart becomes his greatest power. A deeply emotional and uplifting fantasy tale.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTGo25IN3Za3BIqwnCs48a1KWfuvsoCMomSQ&s",
+    "platforms": [
+      "Crunchyroll"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "The Tatami Galaxy",
+    "type": "Anime",
+    "genre": "Psychological, Drama",
+    "rating": 8.5,
+    "seasons": 1,
+    "episodes": 11,
+    "description": "A nameless college student relives his university life through countless parallel possibilities, each shaped by decisions, regrets, and missed opportunities. As he chases the illusion of a perfect life, he slowly realizes that happiness lies in the present. An artistic and introspective journey about choices, identity, and youth.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9aDPLmXXCup1zw37KcAbMgCwWbfM4ok5OXw&s",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Oshi no Ko",
+    "type": "Anime",
+    "genre": "Drama, Psychological, Idol",
+    "rating": 8.9,
+    "seasons": 1,
+    "episodes": 11,
+    "description": "A tragic twist of fate ties two souls to the dark and glamorous world of the entertainment industry. Behind the smiles, the idol world hides manipulation, obsession, and betrayal. As truth and vengeance intertwine, every success carries emotional scars. A gripping drama about identity, love, and the cost of fame.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkOvIOVfcTaCK1-fnNfxQBf9C3iGMPa4wQfQ&s",
+    "platforms": [
+      "Netflix",
+      "Prime Video"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Cyberpunk: Edgerunners",
+    "type": "Anime",
+    "genre": "Sci-Fi, Action",
+    "rating": 8.8,
+    "seasons": 1,
+    "episodes": 10,
+    "description": "A street kid struggling to survive in Night City becomes drawn into the dangerous world of cyber-enhanced mercenaries. As he rises through the criminal underworld, he must choose between love, survival, and ambition in a city built on chaos. A visually stunning and tragic story about freedom, greed, and human connection.",
+    "image": "https://image.tmdb.org/t/p/w500/7jSWOc6jWSw5hZ78HB8Hw3pJxuk.jpg",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Suzume",
+    "type": "Anime Movie",
+    "genre": "Fantasy, Adventure, Romance",
+    "rating": 8.2,
+    "seasons": 1,
+    "episodes": 1,
+    "description": "A high school girl encounters a mysterious traveler searching for doors that seal natural disasters across Japan. When she becomes involved in his mission, she must confront memories of loss and the courage to move forward. A beautiful and emotional journey of healing and connection.",
+    "image": "https://m.media-amazon.com/images/I/712RJREjHGL.jpg",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Made in Abyss",
+    "type": "Anime",
+    "genre": "Adventure, Mystery, Dark Fantasy",
+    "rating": 8.7,
+    "seasons": 2,
+    "episodes": 25,
+    "description": "Riko and Reg descend into the Abyss, a vast and dangerous chasm filled with relics, monsters, and hidden horrors. Each layer reveals painful truths about sacrifice and survival. Their innocent curiosity slowly transforms into a haunting quest for identity and purpose. A beautifully dark and emotional adventure.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDy4su4gCsgyw8xHLjr5gjmMypzvTc-TKLYQ&s",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "The Girl Who Leapt Through Time",
+    "type": "Anime Movie",
+    "genre": "Sci-Fi, Romance, Drama",
+    "rating": 8.5,
+    "seasons": 1,
+    "episodes": 1,
+    "description": "A carefree teenager gains the ability to leap through time and uses it to fix small mistakes in her life. But every change carries unexpected consequences, leading her to confront love, loss, and responsibility. A nostalgic and heartfelt story about youth and fleeting moments.",
+    "image": "https://m.media-amazon.com/images/M/MV5BMjA4MjE4NzE4NF5BMl5BanBnXkFtZTgwMjg1NDIxOTE@._V1_.jpg",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Paprika",
+    "type": "Anime Movie",
+    "genre": "Sci-Fi, Psychological",
+    "rating": 8.2,
+    "seasons": 1,
+    "episodes": 1,
+    "description": "A groundbreaking device allows therapists to enter their patients’ dreams, until it is stolen and used to blur the boundary between fantasy and reality. As dreams begin to consume the waking world, a mysterious woman named Paprika must uncover the truth. A visually surreal and thought-provoking masterpiece.",
+    "image": "https://cdn.posteritati.com/posters/000/000/064/678/paprika-md-web.jpg",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Silent Mobius",
+    "type": "Anime Movie",
+    "genre": "Sci-Fi, Action, Fantasy",
+    "rating": 7.5,
+    "seasons": 1,
+    "episodes": 1,
+    "description": "In a futuristic Tokyo threatened by demonic beings from another dimension, a special all-female police task force rises to defend humanity. Bound by trauma and determination, they confront enemies that test both strength and spirit. A stylish blend of cyberpunk and supernatural action.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzVEKd4TqzUqhB03Ing0Cbh_XQZZjHGv3iEQ&s",
+    "platforms": [
+      "Prime Video"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "I Want to Eat Your Pancreas",
+    "type": "Anime Movie",
+    "genre": "Drama, Romance",
+    "rating": 8.6,
+    "seasons": 1,
+    "episodes": 1,
+    "description": "A quiet and distant student develops an unexpected bond with a cheerful girl who hides a terminal illness. Their time together changes the way they view life, solitude, and the meaning of connection. A heartbreaking yet uplifting story about acceptance, memories, and love.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWo0zblzm3CZLJzHnh2m-yop-QT9RKfxsUdQ&s",
+    "platforms":[
+      "Netflix"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "The Wind Rises",
+    "type": "Anime Movie",
+    "genre": "Historical, Drama",
+    "rating": 8.3,
+    "seasons": 1,
+    "episodes": 1,
+    "description": "Inspired by aviation pioneers, Jiro devotes his life to designing aircraft while witnessing the tragedies of war and the fragility of love. His ambition brings both fulfillment and heartbreak as history unfolds around him. A poetic and emotional tale about dreams, sacrifice, and purpose.",
+    "image": "https://image.tmdb.org/t/p/w500/jfwSexzlIzaOgxP9A8bTA6t8YYb.jpg",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Josee, the Tiger and the Fish",
+    "type": "Anime Movie",
+    "genre": "Romance, Drama",
+    "rating": 8.2,
+    "seasons": 1,
+    "episodes": 1,
+    "description": "A free-spirited young woman confined to a wheelchair meets a university student who helps her rediscover the outside world. As their relationship deepens, they confront vulnerability, dreams, and emotional distance. A warm and touching story about independence and love.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4Vg7dTL7BCR3yz5J_jb2y6iZk1k3d885uCg&s",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "The Boy and the Beast",
+    "type": "Anime Movie",
+    "genre": "Fantasy, Adventure",
+    "rating": 8.1,
+    "seasons": 1,
+    "episodes": 1,
+    "description": "A lonely boy stumbles into a hidden world of beast-like creatures and becomes the apprentice of a fierce warrior. Through rivalry, conflict, and unexpected family bonds, both teacher and student learn to confront their inner struggles. A heartwarming tale about belonging and self-discovery.",
+    "image": "https://lh5.googleusercontent.com/proxy/c8KVHusXCydK-bNHftou4yDt1PAafAR_EnulQS7StUilVrk6A1STTKRjg1SCyKQEnmB5IAgQD8jpdMYU6NdR99L7l83IZTyvlw5xt2KpMI6nbiZAQWY",
+    "platforms": [
+      "Netflix"
+    ]
+  },
+  {
+    "id": 40,
+    "title": "The Deer King",
+    "type": "Anime Movie",
+    "genre": "Fantasy, Adventure, Drama",
+    "rating": 7.9,
+    "seasons": 1,
+    "episodes": 1,
+    "description": "After surviving a deadly plague outbreak, a former soldier and a young girl embark on a journey across war-torn lands pursued by forces seeking the secret to their survival. Along the way, they uncover painful truths about freedom, loyalty, and sacrifice. A visually rich and emotional fantasy adventure.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfjQWQItjAuJwMf9ofaJN1yU6O3mueKO1fFw&s",
+    "platforms": [
+      "Netflix"
+    ]
+  }
+]

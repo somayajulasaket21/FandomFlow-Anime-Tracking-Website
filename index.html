@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FandomFlow</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="nav-left">
+            <span class="logo">FANDOMFLOW</span>
+            <nav class="nav-links">
+                <button class="nav-btn active" data-page="home">Home</button>
+                <button class="nav-btn" data-page="browse">Browse</button>
+                <button class="nav-btn" data-page="mylist">My List</button>
+                <button class="nav-btn" data-page="reviews">Reviews</button>
+                <button class="nav-btn" data-page="polls">Polls</button>
+                <button class="nav-btn" data-page="clubs">Clubs</button>
+            </nav>
+        </div>
+
+        <div class="nav-right">
+            <button class="icon-btn" id="themeToggle">☀</button>
+            <button class="user-btn" id="authBtn">Sign In</button>
+            <button class="menu-btn">☰</button>
+        </div>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button data-page="home">Home</button>
+        <button data-page="browse">Browse</button>
+        <button data-page="mylist">My List</button>
+        <button data-page="reviews">Reviews</button>
+        <button data-page="polls">Polls</button>
+        <button data-page="clubs">Clubs</button>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main id="app">
+
+        <section class="page active" id="home">
+
+            <h1 class="hero-title">
+                FLOW WITH<br>
+                THE <span>NEXUS</span>
+            </h1>
+
+            <p class="hero-text">
+                Join the ultimate platform for tracking, discussing, and discovering media.
+                Your journey through the fandom starts here.
+            </p>
+
+            <div class="hero-actions">
+                <button class="btn-primary">Explore</button>
+                <button class="btn-secondary">My Records</button>
+            </div>
+
+            <section class="home-section">
+
+                <div class="home-row-header">
+                    <h2>Trending Anime</h2>
+                    <span class="row-subtitle">Top watched anime right now</span>
+                </div>
+
+                <div id="trendingAnimeRow" class="scroll-row"></div>
+
+            </section>
+
+
+            <section class="home-section">
+
+                <div class="home-row-header">
+                    <h2>Trending Anime Movies</h2>
+                    <span class="row-subtitle">Popular anime films</span>
+                </div>
+
+                <div id="trendingMovieRow" class="scroll-row"></div>
+
+            </section>
+
+
+        </section>
+        <section class="page" id="profilePage" style="display:none;">
+            <h1 class="page-title">Profile</h1>
+
+            <div class="profile-card">
+                <h2 id="profileName"></h2>
+
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <span id="statViews">0</span>
+                        <p>Views</p>
+                    </div>
+                    <div class="stat-box">
+                        <span id="statReviews">0</span>
+                        <p>Reviews</p>
+                    </div>
+                    <div class="stat-box">
+                        <span id="statPolls">0</span>
+                        <p>Polls</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+    <!-- DETAILS MODAL -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+
+            <button class="modal-close" id="closeModal">✕</button>
+
+            <div class="modal-body">
+
+                <!-- Poster -->
+                <div class="modal-poster">
+                    <img id="modalImage">
+                </div>
+
+                <!-- Right Info -->
+                <div class="modal-info">
+
+                    <h2 id="modalTitle"></h2>
+
+                    <div class="modal-meta">
+                        <span class="badge" id="modalType"></span>
+                        <span class="badge" id="modalGenre"></span>
+                        <span class="badge">
+                            ⭐ <span id="modalRating"></span>
+                        </span>
+                    </div>
+
+                    <p id="modalDesc"></p>
+
+                    <div class="platforms">
+                        <span class="platform-label">Available on :</span>
+                        <div id="platformList" class="platform-tags"></div>
+                    </div>
+
+                    <div class="status-buttons">
+                        <button data-status="watching">Watching</button>
+                        <button data-status="completed">Completed</button>
+                        <button data-status="onhold">On Hold</button>
+                        <button data-status="dropped">Dropped</button>
+                        <button data-status="plantowatch">Plan to Watch</button>
+                        <button class="danger" onclick="deleteShow(currentShow.id)">Delete Show</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <section class="page" id="mylist">
+        <h1 class="page-title">My List</h1>
+
+        <div class="list-section" data-status="watching">
+            <h2>Watching</h2>
+            <div class="list-grid"></div>
+        </div>
+
+        <div class="list-section" data-status="completed">
+            <h2>Completed</h2>
+            <div class="list-grid"></div>
+        </div>
+
+        <div class="list-section" data-status="onhold">
+            <h2>On Hold</h2>
+            <div class="list-grid"></div>
+        </div>
+
+        <div class="list-section" data-status="dropped">
+            <h2>Dropped</h2>
+            <div class="list-grid"></div>
+        </div>
+
+        <div class="list-section" data-status="plantowatch">
+            <h2>Plan to Watch</h2>
+            <div class="list-grid"></div>
+        </div>
+    </section>
+
+    <!-- TOASTS -->
+    <div id="toastContainer"></div>
+
+    <section class="page" id="browse">
+        <div class="browse-header">
+            <h1 class="page-title">Browse</h1>
+
+            <div class="browse-controls">
+
+                <input id="searchInput" type="text" placeholder="Search shows..." />
+
+                <select id="typeFilter">
+                    <option value="all">All Types</option>
+                    <option value="Anime">Anime</option>
+                    <option value="Movie">Movie</option>
+                </select>
+
+                <button id="addShowBtn" class="btn-primary">+ Add Show</button>
+
+            </div>
+
+            <div class="genre-bar" id="genreBar"></div>
+
+        </div>
+
+        <div class="card-grid" id="browseGrid"></div>
+    </section>
+
+    <!-- ADD SHOW MODAL -->
+    <div class="modal-overlay" id="addShowModal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeAddShow()">✕</button>
+
+            <div class="modal-content">
+                <h2>Add New Show</h2>
+
+                <label>TITLE</label>
+                <input id="showTitle" placeholder="Show title">
+
+                <label>IMAGE URL</label>
+                <input id="showImage" placeholder="https://...">
+
+                <label>GENRE</label>
+                <input id="showGenre" placeholder="Action, Drama, Fantasy">
+
+                <div class="inline-group">
+                    <div>
+                        <label>RATING</label>
+                        <input id="showRating" type="number" step="0.1" min="0" max="10">
+                    </div>
+
+                    <div>
+                        <label>EPISODES</label>
+                        <input id="showEpisodes" type="number">
+                    </div>
+                </div>
+
+                <label>TYPE</label>
+                <select id="showType">
+                    <option>Anime</option>
+                    <option>Series</option>
+                    <option>Movie</option>
+                </select>
+
+                <label>DESCRIPTION</label>
+                <textarea id="showDescription" placeholder="Short description..."></textarea>
+
+                <button class="btn-primary" onclick="saveShow()">Save</button>
+
+                <button class="btn-cancel" onclick="closeAddShow()">Cancel</button>
+
+
+            </div>
+        </div>
+    </div>
+
+    <section class="page" id="reviews">
+        <div class="reviews-header">
+            <h1 class="page-title">Reviews</h1>
+            <button class="btn-primary" id="openReviewModal">+ Add Review</button>
+        </div>
+
+        <div id="reviewsList" class="reviews-list"></div>
+    </section>
+
+    <!-- ADD REVIEW MODAL -->
+    <div class="modal-overlay" id="reviewModal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeReview()">✕</button>
+
+            <div class="modal-content">
+                <h2>Add Review</h2>
+
+                <label>SHOW</label>
+                <select id="reviewShow"></select>
+
+                <div class="inline-group">
+                    <div>
+                        <label>YOUR NAME</label>
+                        <input id="reviewAuthor" placeholder="Your name">
+                    </div>
+
+                    <div>
+                        <label>RATING</label>
+                        <input id="reviewRating" type="number" min="1" max="10">
+                    </div>
+                </div>
+
+                <label>REVIEW</label>
+                <textarea id="reviewText" placeholder="Write your review..."></textarea>
+
+                <button class="btn-primary" onclick="saveReview()">Submit</button>
+
+            </div>
+        </div>
+    </div>
+
+    <section class="page" id="polls">
+        <div class="polls-header">
+            <h1 class="page-title">Polls</h1>
+            <button class="btn-primary" id="openPollModal">+ Create Poll</button>
+        </div>
+
+        <div id="pollsList" class="polls-list"></div>
+    </section>
+
+    <!-- CREATE POLL MODAL -->
+    <div class="modal-overlay" id="pollModal">
+        <div class="modal pro-modal">
+
+            <button class="modal-close" onclick="closePoll()">✕</button>
+
+            <div class="modal-content form-modal">
+
+                <h2>Create Poll</h2>
+
+                <input id="pollQuestion" placeholder="Poll question" />
+                <input id="pollOpt1" placeholder="Option 1" />
+                <input id="pollOpt2" placeholder="Option 2" />
+
+                <button class="btn-primary" onclick="createPoll()">Publish</button>
+            </div>
+        </div>
+    </div>
+
+    <section class="page" id="clubs">
+        <div class="clubs-header">
+            <h1 class="page-title">Clubs</h1>
+        </div>
+
+        <div class="clubs-grid" id="clubsGrid"></div>
+    </section>
+
+    <!-- CLUB CHAT MODAL -->
+    <div class="modal-overlay" id="clubChatModal">
+        <div class="modal chat-modal">
+            <button class="modal-close" onclick="closeClubChat()">✕</button>
+
+            <div class="modal-content">
+                <h2 id="clubTitle"></h2>
+
+                <div class="chat-box" id="chatBox"></div>
+
+                <div class="chat-input">
+                    <input id="chatMessage" placeholder="Type message..." />
+                    <button class="btn-primary" onclick="sendMessage()">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="page" id="profile">
+        <h1 class="page-title">Profile</h1>
+
+        <div class="profile-card">
+            <div class="avatar">S</div>
+
+            <div class="profile-info">
+                <h2 id="profileName">Guest</h2>
+                <p class="profile-sub">Joined <span id="joinDate"></span></p>
+            </div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-box">
+                <h3 id="statShows">0</h3>
+                <p>Total Shows</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 id="statCompleted">0</h3>
+                <p>Completed</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 id="statEpisodes">0</h3>
+                <p>Episodes Watched</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 id="statDays">0</h3>
+                <p>Days Watched</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 id="statRating">0</h3>
+                <p>Average Rating</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 id="statGenre">–</h3>
+                <p>Top Genre</p>
+            </div>
+        </div>
+    </section>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <h4>FANDOMFLOW</h4>
+                <p>Flow through your fandom.</p>
+            </div>
+            <div>
+                <h4>Platform</h4>
+                <a>Home</a>
+                <a>Browse</a>
+                <a>My List</a>
+            </div>
+            <div>
+                <h4>Community</h4>
+                <a>Reviews</a>
+                <a>Polls</a>
+                <a>Clubs</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
